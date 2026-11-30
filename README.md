@@ -26,17 +26,17 @@
 
 ---
 
-### 👋 About Me
+### About Me
 
-- 🎓 **Informatics Graduate (Bc.)** from the **Technical University of Košice (TUKE)**, currently based in **Bratislava, Slovakia**.
-- 💻 Passionate about building cross-platform desktop software, RESTful web services, algorithmic engines, and automated data workflows.
-- 🧪 Focused on **clean modular architecture**, **unit & headless UI testing**, **CI/CD pipelines (GitHub Actions)**, and practical **LLM integrations**.
-- 🎮 Contributed as a volunteer **QA / Game Tester** for the commercial Steam release [*Farewell, Lucia*](https://store.steampowered.com/app/4140780/Farewell_Lucia/).
-- 🌍 **Languages:** Ukrainian (Native), Russian (Native), Slovak (B2), English (B1), Japanese (A1).
+- **Informatics Graduate (Bc.)** from the **Technical University of Košice (TUKE)**, currently based in **Bratislava, Slovakia**.
+- Passionate about building cross-platform desktop software, RESTful web services, algorithmic engines, and automated data workflows.
+- Focused on **clean modular architecture**, **unit & headless UI testing**, **CI/CD pipelines (GitHub Actions)**, and practical **LLM integrations**.
+- Contributed as a volunteer **QA / Game Tester** for the commercial Steam release [*Farewell, Lucia*](https://store.steampowered.com/app/4140780/Farewell_Lucia/).
+- **Languages:** Ukrainian (Native), Russian (Native), Slovak (B2), English (B1), Japanese (A1).
 
 ---
 
-### 🛠️ Tech Stack
+### Tech Stack
 
 **Languages & Backend**  
 ![Python](https://img.shields.io/badge/Python_3-3776AB?style=for-the-badge&logo=python&logoColor=white)
