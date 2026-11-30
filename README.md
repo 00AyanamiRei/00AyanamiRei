@@ -69,7 +69,7 @@
 
 ---
 
-### 🚀 Highlighted Projects
+### Highlighted Projects
 
 | Project | Stack | Description |
 | :--- | :--- | :--- |
@@ -82,7 +82,7 @@
 
 ---
 
-### 📊 GitHub Analytics
+### GitHub Analytics
 
 <div align="center">
   <img height="175" src="https://github-readme-stats.vercel.app/api?username=00AyanamiRei&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=60a5fa&icon_color=3b82f6" />
