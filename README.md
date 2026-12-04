@@ -81,7 +81,8 @@
 | **English Trainer** | `Python` `PySide6` `SQLite` `REST API` `Ollama` | 9-mode language suite with TTS, LanguageTool REST API grammar checks, and local LLM conversation practice with offline fallback. |
 | **Asian Goods E-Commerce & Unpuzzle** | `Java` `Spring Boot` `Vue.js` `MySQL` `Azure` | Full-stack online store deployed on Microsoft Azure and a client-server browser puzzle game powered by a Spring Boot REST API. |
 | **Concept Drift Detection (Thesis)** | `Python` `FCA` `Data Analysis` | Formal Concept Analysis algorithms for detecting statistical drift in streaming datasets. |
-| **Doomscrolling & Moon Survival** | `C#` `Unity` `Git` | Team-developed narrative visual novel and a solo action-survival game with custom combat and quest systems. |
+| **[Energy Collector (Moon Survival)](https://00ayanamirei.itch.io/energy-collector)** | `C#` `Unity` `WebGL` `Git` | Solo 3D action-survival game with custom combat, enemy AI, stamina, and quest systems. |
+| **[Doom Scrolling](https://oleh-hul.itch.io/doom-scrolling)** | `C#` `Unity` `WebGL` `Git` | Team-developed 2D narrative arcade (Game Jam Košice 2026). |
 
 ---
 
