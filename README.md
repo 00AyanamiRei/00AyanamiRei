@@ -82,7 +82,7 @@
 | **Asian Goods E-Commerce & Unpuzzle** | `Java` `Spring Boot` `Vue.js` `MySQL` `Azure` | Full-stack online store deployed on Microsoft Azure and a client-server browser puzzle game powered by a Spring Boot REST API. | — |
 | **Concept Drift Detection (Thesis)** | `Python` `FCA` `Data Analysis` | Formal Concept Analysis algorithms for detecting statistical drift in streaming datasets. | — |
 | **Energy Collector (Moon Survival)** | `C#` `Unity` `WebGL` `Git` | Solo 3D action-survival game with custom combat, enemy AI, stamina, and quest systems. | [![Play](https://img.shields.io/badge/Play-itch.io-FA5C5C?style=flat-square&logo=itch.io&logoColor=white)](https://00ayanamirei.itch.io/energy-collector) |
-| **Doom Scrolling** | `C#` `Unity` `WebGL` `Git` | Team-developed 2D narrative arcade (Game Jam Košice 2026). | [![Download](https://img.shields.io/badge/Play-itch.io-FA5C5C?style=flat-square&logo=itch.io&logoColor=white)](https://oleh-hul.itch.io/doom-scrolling) |
+| **Doom Scrolling** | `C#` `Unity` `WebGL` `Git` | Team-developed 2D narrative arcade (Game Jam Košice 2026). | [![Download](https://img.shields.io/badge/Download-itch.io-FA5C5C?style=flat-square&logo=itch.io&logoColor=white)](https://oleh-hul.itch.io/doom-scrolling) |
 ---
 
 ### GitHub Analytics
