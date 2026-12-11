@@ -43,6 +43,7 @@
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
 ![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET_10-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
 ![REST API](https://img.shields.io/badge/REST_API-02569B?style=for-the-badge&logo=fastapi&logoColor=white)
 
 **Data & Databases**  
@@ -53,6 +54,7 @@
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 
 **Frontend, Desktop & GameDev**  
+![Avalonia UI](https://img.shields.io/badge/Avalonia_UI-8B44AC?style=for-the-badge&logo=dotnet&logoColor=white)
 ![Qt / PySide6](https://img.shields.io/badge/PySide6_(Qt)-41CD52?style=for-the-badge&logo=qt&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Vue.js](https://img.shields.io/badge/Vue.js-35495E?style=for-the-badge&logo=vuedotjs&logoColor=4FC08D)
@@ -76,6 +78,7 @@
 
 | Project | Stack | Description | Link |
 | :--- | :--- | :--- | :--- |
+| **DriverAI** | `.NET 10` `C#` `Avalonia UI` `Ollama` `LLamaSharp` `xUnit` | Windows driver management & local AI diagnostics desktop app with privilege-separation architecture (Named Pipes IPC), automated backups, and 124+ unit tests. | [![Repo](https://img.shields.io/badge/GitHub-Repo-181717?style=flat-square&logo=github)](https://github.com/00AyanamiRei/DriverAI) |
 | **Config-Driven Portfolio Generator** | `Python` `Jinja2` `YAML` `Tailwind` `CI/CD` | Static site generator compiling a single YAML config into a responsive portfolio deployed via GitHub Actions. | [![Live](https://img.shields.io/badge/Live-Demo-2ea44f?style=flat-square)](https://00ayanamirei.github.io/portfolio-generator/) |
 | **Japanese Dictation Trainer** | `Python` `PySide6` `NumPy` `Algorithms` | Desktop trainer with a custom non-neural handwriting recognition engine (point-cloud & stroke-order matching) and headless UI tests. | — |
 | **English Trainer** | `Python` `PySide6` `SQLite` `REST API` `Ollama` | 9-mode language suite with TTS, LanguageTool REST API grammar checks, and local LLM conversation practice with offline fallback. | — |
@@ -83,6 +86,7 @@
 | **Concept Drift Detection (Thesis)** | `Python` `FCA` `Data Analysis` | Formal Concept Analysis algorithms for detecting statistical drift in streaming datasets. | — |
 | **Energy Collector (Moon Survival)** | `C#` `Unity` `WebGL` `Git` | Solo 3D action-survival game with custom combat, enemy AI, stamina, and quest systems. | [![Play](https://img.shields.io/badge/Play-itch.io-FA5C5C?style=flat-square&logo=itch.io&logoColor=white)](https://00ayanamirei.itch.io/energy-collector) |
 | **Doom Scrolling** | `C#` `Unity` `WebGL` `Git` | Team-developed 2D narrative arcade (Game Jam Košice 2026). | [![Download](https://img.shields.io/badge/Download-itch.io-FA5C5C?style=flat-square&logo=itch.io&logoColor=white)](https://oleh-hul.itch.io/doom-scrolling) |
+
 ---
 
 ### GitHub Analytics
